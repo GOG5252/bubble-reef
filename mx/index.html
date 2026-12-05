@@ -16,7 +16,9 @@
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);
 background:linear-gradient(180deg,var(--sea1),var(--sea2) 60%,#fff);min-height:100vh}
 main{max-width:460px;margin:0 auto;padding:20px 16px 28px;text-align:center}
-.app{display:flex;align-items:center;gap:14px;text-align:left}
+.card{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(255,107,74,.15)}
+.app{display:flex;align-items:center;gap:14px;text-align:left;margin-bottom:16px}
+.play{pointer-events:none}
 .app img{width:72px;height:72px;border-radius:16px;box-shadow:0 2px 8px rgba(15,49,87,.25);flex:none}
 .app h1{font-size:1.25rem;line-height:1.25;margin:0}
 .app p{margin:2px 0 0;font-size:.9rem;opacity:.8}
@@ -34,13 +36,13 @@ footer{font-size:.78rem;opacity:.75;margin-top:26px;line-height:1.6}footer a{col
 </head>
 <body>
 <main>
-<div class="app"><img src="../lp/icon.jpg" alt="" width="72" height="72">
-<div><h1>Bubble Reef: Ordena peces</h1><p>1500 niveles · Sin cronómetro</p></div></div>
-<p class="tag">Un puzzle tranquilo de ordenar peces a tu ritmo, sin cronómetro: 1500 niveles, 560 peces para coleccionar y tu propio arrecife para decorar.</p>
+<a class="card app" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_mx&amp;mt=8"><img src="../lp/icon.jpg" alt="" width="72" height="72">
+<div><h1>Bubble Reef: Ordena peces</h1><p>1500 niveles · Sin cronómetro</p></div></a>
 <a class="cta" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_mx&amp;mt=8">Descargar gratis en el App Store</a>
+<a class="card" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_mx&amp;mt=8"><p class="tag">Un puzzle tranquilo de ordenar peces a tu ritmo, sin cronómetro: 1500 niveles, 560 peces para coleccionar y tu propio arrecife para decorar.</p>
 <video class="play" src="../lp/play.mp4" poster="../lp/play.jpg" autoplay muted loop playsinline preload="auto"
  aria-label="Partida de Bubble Reef: burbujas con peces y frascos para ordenarlos"></video>
-<ul><li>Sin cronómetro</li><li>1500 niveles</li><li>560 peces para coleccionar</li><li>Tu propio arrecife</li></ul>
+<ul><li>Sin cronómetro</li><li>1500 niveles</li><li>560 peces para coleccionar</li><li>Tu propio arrecife</li></ul></a>
 <a class="cta" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_mx&amp;mt=8">Descargar gratis en el App Store</a>
 <p class="note">Para iPhone y iPad. Gratis, con compras opcionales dentro de la app y anuncios.</p>
 <footer><a href="../privacy.html">Privacidad (en inglés)</a> · <a href="../">Soporte (en inglés)</a><br>

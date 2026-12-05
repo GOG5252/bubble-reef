@@ -16,7 +16,9 @@
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);
 background:linear-gradient(180deg,var(--sea1),var(--sea2) 60%,#fff);min-height:100vh}
 main{max-width:460px;margin:0 auto;padding:20px 16px 28px;text-align:center}
-.app{display:flex;align-items:center;gap:14px;text-align:left}
+.card{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:rgba(255,107,74,.15)}
+.app{display:flex;align-items:center;gap:14px;text-align:left;margin-bottom:16px}
+.play{pointer-events:none}
 .app img{width:72px;height:72px;border-radius:16px;box-shadow:0 2px 8px rgba(15,49,87,.25);flex:none}
 .app h1{font-size:1.25rem;line-height:1.25;margin:0}
 .app p{margin:2px 0 0;font-size:.9rem;opacity:.8}
@@ -34,13 +36,13 @@ footer{font-size:.78rem;opacity:.75;margin-top:26px;line-height:1.6}footer a{col
 </head>
 <body>
 <main>
-<div class="app"><img src="../lp/icon.jpg" alt="" width="72" height="72">
-<div><h1>Bubble Reef: Fish Sort</h1><p>1500 bölüm · Süre baskısı yok</p></div></div>
-<p class="tag">Süre baskısı olmayan sakin bir balık ayırma bulmacası: 1500 bölüm, 560 koleksiyon balığı ve süsleyebileceğin kendi resifin.</p>
+<a class="card app" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_tr&amp;mt=8"><img src="../lp/icon.jpg" alt="" width="72" height="72">
+<div><h1>Bubble Reef: Fish Sort</h1><p>1500 bölüm · Süre baskısı yok</p></div></a>
 <a class="cta" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_tr&amp;mt=8">App Store&#x27;dan ücretsiz indir</a>
+<a class="card" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_tr&amp;mt=8"><p class="tag">Süre baskısı olmayan sakin bir balık ayırma bulmacası: 1500 bölüm, 560 koleksiyon balığı ve süsleyebileceğin kendi resifin.</p>
 <video class="play" src="../lp/play.mp4" poster="../lp/play.jpg" autoplay muted loop playsinline preload="auto"
  aria-label="Bubble Reef oynanışı: baloncuklardaki balıklar ve onları ayıracağın kavanozlar"></video>
-<ul><li>Süre baskısı yok</li><li>1500 bölüm</li><li>560 koleksiyon balığı</li><li>Kendi resifin</li></ul>
+<ul><li>Süre baskısı yok</li><li>1500 bölüm</li><li>560 koleksiyon balığı</li><li>Kendi resifin</li></ul></a>
 <a class="cta" href="https://apps.apple.com/app/apple-store/id6828961459?pt=129663657&amp;ct=meta_tr&amp;mt=8">App Store&#x27;dan ücretsiz indir</a>
 <p class="note">iPhone ve iPad için. Ücretsiz; isteğe bağlı uygulama içi satın almalar ve reklamlar içerir.</p>
 <footer><a href="../privacy.html#tr">Gizlilik Politikası</a> · <a href="../#tr">Destek</a><br>
